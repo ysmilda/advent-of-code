@@ -33,6 +33,7 @@ import (
 	aoc2025day6 "github.com/ysmilda/Advent-of-code/solutions/2025/day6"
 	aoc2025day7 "github.com/ysmilda/Advent-of-code/solutions/2025/day7"
 	aoc2025day8 "github.com/ysmilda/Advent-of-code/solutions/2025/day8"
+	aoc2025day9 "github.com/ysmilda/Advent-of-code/solutions/2025/day9"
 )
 
 func init() {
@@ -71,6 +72,7 @@ func init() {
 			aoc2025day6.GetSolver(),
 			aoc2025day7.GetSolver(),
 			aoc2025day8.GetSolver(),
+			aoc2025day9.GetSolver(),
 		},
 	}
 }

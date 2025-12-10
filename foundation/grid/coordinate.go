@@ -109,3 +109,7 @@ func (c Coordinate) Within(size Coordinate) bool {
 func (c Coordinate) ManhattanDistance(other Coordinate) int {
 	return aocmath.Abs(c.X-other.X) + aocmath.Abs(c.Y-other.Y)
 }
+
+func (c Coordinate) Area(other Coordinate) int {
+	return (1 + aocmath.Abs(c.X-other.X)) * (1 + aocmath.Abs(c.Y-other.Y))
+}
