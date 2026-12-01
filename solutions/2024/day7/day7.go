@@ -92,9 +92,9 @@ func (s *puzzle) Parse(input string) {
 		colon := strings.Index(line, ":")
 		equation.result = aocstrconv.MustAtoi(line[:colon])
 
-		parts := strings.Split(line[colon+2:], " ")
+		parts := strings.SplitSeq(line[colon+2:], " ")
 
-		for _, part := range parts {
+		for part := range parts {
 			equation.numbers = append(equation.numbers, aocstrconv.MustAtoi(part))
 		}
 

@@ -65,7 +65,7 @@ func (s puzzle) Part2() (int, error) {
 		wg.Add(1)
 		go func(seed, rng int) {
 			localLowest := 1 << 32
-			for j := 0; j < rng; j++ {
+			for j := range rng {
 				input := seed + j
 				for _, m := range s.input.mappings {
 					input = getDestination(input, m)

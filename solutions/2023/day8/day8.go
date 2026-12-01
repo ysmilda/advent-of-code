@@ -74,7 +74,6 @@ func (s puzzle) Part2() (int, error) {
 
 	counts := make(chan int)
 	for _, node := range nodes {
-		node := node
 
 		go func() {
 			count := 0

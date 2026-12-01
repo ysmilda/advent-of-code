@@ -93,8 +93,8 @@ func parseGame(input string) game {
 	id := aocstrconv.MustAtoi(strings.Fields(colonSplit[0])[1])
 
 	hands := []hand{}
-	handsString := strings.Split(colonSplit[1], ";")
-	for _, handString := range handsString {
+	handsString := strings.SplitSeq(colonSplit[1], ";")
+	for handString := range handsString {
 		hands = append(hands, parseHand(handString))
 	}
 

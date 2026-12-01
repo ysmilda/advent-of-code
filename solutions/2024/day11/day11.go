@@ -2,6 +2,7 @@ package aoc2024day11
 
 import (
 	_ "embed"
+	"maps"
 	"strings"
 
 	"github.com/ysmilda/Advent-of-code/foundation/aocmath"
@@ -65,9 +66,7 @@ func blink(times int, in []int) int {
 		}
 
 		stones = map[int]int{}
-		for k, v := range next {
-			stones[k] = v
-		}
+		maps.Copy(stones, next)
 		next = map[int]int{}
 	}
 

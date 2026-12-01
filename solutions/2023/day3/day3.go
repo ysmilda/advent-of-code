@@ -70,7 +70,7 @@ func (s *puzzle) Parse(input string) {
 	symbols := make(map[symbol][]int)
 	partNumbers := []int{}
 
-	for i := 0; i < len(lines); i++ {
+	for i := range lines {
 		foundPartNumber := false
 		partNumber := 0
 		foundSymbols := make(map[symbol]any)

@@ -56,17 +56,17 @@ func (s puzzle) Part1() (int, error) {
 
 func (s puzzle) Part2() (int, error) {
 	// Seemed easier than reparsing the input, not the fastest solution though
-	tempTime := ""
-	tempDistance := ""
+	var tempTime strings.Builder
+	var tempDistance strings.Builder
 
 	for _, r := range s.input {
-		tempTime += strconv.Itoa(r.time)
-		tempDistance += strconv.Itoa(r.distance)
+		tempTime.WriteString(strconv.Itoa(r.time))
+		tempDistance.WriteString(strconv.Itoa(r.distance))
 	}
 
 	combinedRace := race{
-		time:     aocstrconv.MustAtoi(tempTime),
-		distance: aocstrconv.MustAtoi(tempDistance),
+		time:     aocstrconv.MustAtoi(tempTime.String()),
+		distance: aocstrconv.MustAtoi(tempDistance.String()),
 	}
 
 	return combinedRace.findNumberOfWaysToWin(), nil

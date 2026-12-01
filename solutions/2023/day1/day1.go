@@ -61,7 +61,7 @@ func findDigits(line string) []int {
 
 func replace(line string) string {
 	length := len(line)
-	for i := 0; i < length; i++ {
+	for i := range length {
 		if length-i >= 3 {
 			switch line[i : i+3] {
 			case "one":
