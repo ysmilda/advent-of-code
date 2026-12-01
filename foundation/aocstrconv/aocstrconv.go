@@ -13,7 +13,7 @@ func MustAtoi(s string) int {
 
 // MustAtoiSlice converts a slice of strings to a slice of integers. It panics if the conversion fails.
 func MustAtoiSlice(s []string) []int {
-	var i []int
+	i := make([]int, 0, len(s))
 	for _, v := range s {
 		i = append(i, MustAtoi(v))
 	}
