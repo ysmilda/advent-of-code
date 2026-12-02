@@ -1,16 +1,12 @@
 package aoc2023day11
 
 import (
-	_ "embed"
 	"strings"
 
 	"github.com/ysmilda/Advent-of-code/foundation/aocmath"
 	"github.com/ysmilda/Advent-of-code/foundation/grid"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	grid grid.Grid[bool]
@@ -89,10 +85,6 @@ func (s puzzle) GetGalaxies() []grid.Coordinate {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

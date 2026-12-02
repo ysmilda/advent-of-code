@@ -1,7 +1,6 @@
 package aoc2024day3
 
 import (
-	_ "embed"
 	"regexp"
 	"strings"
 
@@ -12,19 +11,12 @@ import (
 var multiplication = regexp.MustCompile(`mul\([0-9]{1,3},[0-9]{1,3}\)`)
 var all = regexp.MustCompile(`mul\([0-9]{1,3},[0-9]{1,3}\)|do\(\)|don't\(\)`)
 
-//go:embed input.txt
-var inputFile string
-
 type puzzle struct {
 	input []string
 }
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

@@ -2,16 +2,12 @@ package aoc2025day5
 
 import (
 	"cmp"
-	_ "embed"
 	"slices"
 	"strings"
 
 	"github.com/ysmilda/Advent-of-code/foundation/aocstrconv"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	input database
@@ -29,10 +25,6 @@ type freshIDrange struct {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

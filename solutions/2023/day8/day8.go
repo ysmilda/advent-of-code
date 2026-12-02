@@ -1,15 +1,11 @@
 package aoc2023day8
 
 import (
-	_ "embed"
 	"strings"
 
 	"github.com/ysmilda/Advent-of-code/foundation/aocmath"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	instructions string
@@ -33,10 +29,6 @@ func (i instruction) Follow(direction byte) string {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

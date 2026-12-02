@@ -2,7 +2,6 @@ package aoc2025day8
 
 import (
 	"cmp"
-	_ "embed"
 	"maps"
 	"math"
 	"slices"
@@ -13,9 +12,6 @@ import (
 	"github.com/ysmilda/Advent-of-code/foundation/aocstrconv"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	input []coordinate
@@ -36,10 +32,6 @@ func (c coordinate) distance(o coordinate) float64 {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

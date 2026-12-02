@@ -2,7 +2,6 @@ package aoc2023day7
 
 import (
 	"cmp"
-	_ "embed"
 	"slices"
 	"strings"
 
@@ -16,19 +15,12 @@ type hand struct {
 	bid      int
 }
 
-//go:embed input.txt
-var inputFile string
-
 type puzzle struct {
 	input string
 }
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

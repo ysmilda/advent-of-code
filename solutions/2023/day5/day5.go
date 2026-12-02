@@ -1,16 +1,12 @@
 package aoc2023day5
 
 import (
-	_ "embed"
 	"strings"
 	"sync"
 
 	"github.com/ysmilda/Advent-of-code/foundation/aocstrconv"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	input garden
@@ -29,10 +25,6 @@ type mapping struct {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

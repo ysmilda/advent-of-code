@@ -4,6 +4,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
+	"github.com/ysmilda/Advent-of-code/foundation/aocinput"
 )
 
 var testInput = `..@@.@@@@.
@@ -41,7 +42,7 @@ func TestPart2(t *testing.T) {
 
 func BenchmarkPart1(b *testing.B) {
 	solver := puzzle{}
-	solver.Parse(inputFile)
+	solver.Parse(aocinput.Read(b))
 
 	for b.Loop() {
 		res, _ := solver.Part1()
@@ -50,7 +51,7 @@ func BenchmarkPart1(b *testing.B) {
 }
 func BenchmarkPart2(b *testing.B) {
 	solver := puzzle{}
-	solver.Parse(inputFile)
+	solver.Parse(aocinput.Read(b))
 
 	for b.Loop() {
 		res, _ := solver.Part2()

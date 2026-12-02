@@ -1,7 +1,6 @@
 package aoc2024day12
 
 import (
-	_ "embed"
 	"maps"
 	"strings"
 
@@ -9,19 +8,12 @@ import (
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
 
-//go:embed input.txt
-var inputFile string
-
 type puzzle struct {
 	grid grid.Grid[int]
 }
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {

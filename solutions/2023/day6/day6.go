@@ -1,7 +1,6 @@
 package aoc2023day6
 
 import (
-	_ "embed"
 	"math"
 	"strconv"
 	"strings"
@@ -9,9 +8,6 @@ import (
 	"github.com/ysmilda/Advent-of-code/foundation/aocstrconv"
 	"github.com/ysmilda/Advent-of-code/foundation/solver"
 )
-
-//go:embed input.txt
-var inputFile string
 
 type puzzle struct {
 	input []race
@@ -34,10 +30,6 @@ func (r race) findNumberOfWaysToWin() int {
 
 func GetSolver() solver.Solver {
 	return &puzzle{}
-}
-
-func (s puzzle) GetTestInput() string {
-	return inputFile
 }
 
 func (s puzzle) GetDay() int {
